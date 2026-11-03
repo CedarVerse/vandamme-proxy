@@ -461,7 +461,7 @@ vdm server start
 ### 🚀 Getting Started
 - [**Quick Start Guide**](QUICKSTART.md) - Get running in 5 minutes
 - [**Dashboard Guide**](docs/dashboard.md) - Monitor and manage your proxy
-- [**Architecture Overview**](CLAUDE.md) - Deep dive into design decisions
+- [**Architecture Overview**](AGENTS.md) - Deep dive into design decisions
 - [**Development Workflows**](docs/makefile-workflows.md) - Makefile targets and best practices
 
 ### 🌐 Feature Guides
@@ -548,7 +548,7 @@ make test-all          # All tests including E2E
 We welcome contributions! Please see our development guide for details:
 
 - [**Development Workflows**](docs/makefile-workflows.md) - Makefile targets and best practices
-- [**Architecture Overview**](CLAUDE.md) - Design decisions and code structure
+- [**Architecture Overview**](AGENTS.md) - Design decisions and code structure
 - [**Code Style Guide**](docs/makefile-workflows.md#code-quality) - Formatting and linting standards
 
 ---
